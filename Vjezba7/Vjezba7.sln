@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37827.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Vjezba7", "Vjezba7\Vjezba7.vcxproj", "{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Debug|x64.ActiveCfg = Debug|x64
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Debug|x64.Build.0 = Debug|x64
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Debug|x86.ActiveCfg = Debug|Win32
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Debug|x86.Build.0 = Debug|Win32
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Release|x64.ActiveCfg = Release|x64
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Release|x64.Build.0 = Release|x64
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Release|x86.ActiveCfg = Release|Win32
+		{A34E202A-D0F1-4CF0-AFFE-77F28D3AE541}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3062B6A0-C3AD-458B-90E2-3A23EE287635}
+	EndGlobalSection
+EndGlobal
